@@ -1,0 +1,6 @@
+{
+  "name": "The Hippocrates Experience",
+  "description": "An interactive, bilingual location-based narrative game in Larissa, Greece exploring the life, medical philosophy, and healing plants of Hippocrates.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,476 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "EB Garamond", Georgia, "Times New Roman", serif;
+  --font-sans: "Manrope", system-ui, -apple-system, sans-serif;
+  --color-parchment: #f6f1e7;
+  --color-linen: #ede5d5;
+  --color-ivory: #fbf8f2;
+  --color-ink: #1f1b16;
+  --color-ink-muted: #5a5247;
+  --color-olive: #354a34;
+  --color-olive-hover: #283a27;
+  --color-terracotta: #a14a3b;
+  --color-terracotta-soft: #f4e6e3;
+  --color-stone-hairline: #d8cebc;
+  --default-transition-duration: 360ms;
+  --default-transition-timing-function: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@layer base {
+  html {
+    background-color: #f6f1e7;
+    color: #1f1b16;
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    overflow-x: clip;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    min-height: 100dvh;
+    overflow-x: clip;
+    background-color: #f6f1e7;
+    background-image:
+      radial-gradient(at 15% 10%, rgba(237, 229, 213, 0.7) 0px, transparent 55%),
+      radial-gradient(at 85% 90%, rgba(226, 216, 198, 0.55) 0px, transparent 50%);
+    color: #1f1b16;
+  }
+
+  h1,
+  h2,
+  h3,
+  .font-editorial {
+    font-family: var(--font-serif);
+    text-wrap: balance;
+  }
+}
+
+@keyframes fadeInSoft {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes fadeUpSoft {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes chatBoxAppear {
+  0% {
+    opacity: 0;
+    transform: translateY(14px) scale(0.985);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes modalFadeIn {
+  from {
+    opacity: 0;
+    transform: scale(0.97) translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+@keyframes stagePulseRing {
+  0% {
+    opacity: 0.5;
+    transform: scale(1);
+  }
+  70% {
+    opacity: 0;
+    transform: scale(1.48);
+  }
+  100% {
+    opacity: 0;
+    transform: scale(1.48);
+  }
+}
+
+@keyframes stageCheckSettle {
+  0% {
+    transform: scale(0.72);
+    box-shadow: 0 0 0 0 rgba(184, 137, 43, 0.55);
+  }
+  42% {
+    transform: scale(1.26);
+    box-shadow: 0 0 0 6px rgba(184, 137, 43, 0.35), 0 6px 14px -2px rgba(53, 74, 52, 0.35);
+  }
+  72% {
+    transform: scale(0.95);
+    box-shadow: 0 0 0 10px rgba(53, 74, 52, 0.14);
+  }
+  100% {
+    transform: scale(1);
+    box-shadow: 0 0 0 14px rgba(53, 74, 52, 0);
+  }
+}
+
+@keyframes stageUnlockRing {
+  0% {
+    opacity: 0.95;
+    transform: scale(0.95);
+  }
+  55% {
+    opacity: 0.65;
+    transform: scale(1.85);
+  }
+  100% {
+    opacity: 0;
+    transform: scale(2.2);
+  }
+}
+
+@keyframes rewardModalEnter {
+  0% {
+    opacity: 0;
+    transform: translateY(24px) scale(0.86);
+    box-shadow: 0 12px 30px -10px rgba(31, 27, 22, 0.2), 0 0 0 0 rgba(184, 137, 43, 0);
+  }
+  55% {
+    opacity: 1;
+    transform: translateY(-3px) scale(1.022);
+    box-shadow: 0 28px 55px -12px rgba(31, 27, 22, 0.35), 0 0 0 8px rgba(184, 137, 43, 0.22);
+  }
+  80% {
+    transform: translateY(1px) scale(0.996);
+    box-shadow: 0 25px 50px -12px rgba(31, 27, 22, 0.28), 0 0 0 14px rgba(184, 137, 43, 0.08);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+    box-shadow: 0 25px 50px -12px rgba(31, 27, 22, 0.25), 0 0 0 18px rgba(184, 137, 43, 0);
+  }
+}
+
+@keyframes rewardHaloBurst {
+  0% {
+    opacity: 0;
+    transform: scale(0.5);
+  }
+  45% {
+    opacity: 0.9;
+    transform: scale(1.22);
+  }
+  100% {
+    opacity: 0;
+    transform: scale(1.55);
+  }
+}
+
+@keyframes sparkleBadgePop {
+  0% {
+    opacity: 0;
+    transform: scale(0.35) rotate(-30deg);
+  }
+  58% {
+    opacity: 1;
+    transform: scale(1.22) rotate(10deg);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1) rotate(0deg);
+  }
+}
+
+@keyframes glintTwinkle {
+  0% {
+    opacity: 0;
+    transform: scale(0.2) rotate(-25deg);
+  }
+  40% {
+    opacity: 1;
+    transform: scale(1.15) rotate(8deg);
+  }
+  100% {
+    opacity: 0;
+    transform: scale(0.6) rotate(35deg) translateY(-6px);
+  }
+}
+
+@keyframes botanicalBloom {
+  0% {
+    opacity: 0;
+    transform: scale(0.74) rotate(-4deg);
+  }
+  60% {
+    opacity: 1;
+    transform: scale(1.06) rotate(1.5deg);
+  }
+  82% {
+    transform: scale(0.985) rotate(-0.5deg);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1) rotate(0deg);
+  }
+}
+
+@keyframes matchGlow {
+  0% {
+    box-shadow: 0 0 0 0 rgba(53, 74, 52, 0.35);
+    transform: scale(0.99);
+  }
+  50% {
+    box-shadow: 0 0 0 6px rgba(53, 74, 52, 0.12);
+    transform: scale(1.01);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgba(53, 74, 52, 0);
+    transform: scale(1);
+  }
+}
+
+@keyframes softNudge {
+  0% {
+    transform: translateX(0);
+  }
+  25% {
+    transform: translateX(-4px);
+  }
+  55% {
+    transform: translateX(4px);
+  }
+  80% {
+    transform: translateX(-2px);
+  }
+  100% {
+    transform: translateX(0);
+  }
+}
+
+@keyframes sheenSweep {
+  0% {
+    transform: translateX(-120%) skewX(-18deg);
+  }
+  100% {
+    transform: translateX(220%) skewX(-18deg);
+  }
+}
+
+.animate-fade-in {
+  animation: fadeInSoft 700ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.animate-fade-up {
+  animation: fadeUpSoft 750ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.animate-chat-box {
+  animation: chatBoxAppear 720ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.animate-modal-fade {
+  animation: modalFadeIn 650ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.animate-reward-modal {
+  animation: rewardModalEnter 820ms cubic-bezier(0.18, 0.89, 0.32, 1.15) both;
+}
+
+.animate-reward-halo {
+  animation: rewardHaloBurst 1.35s cubic-bezier(0.22, 1, 0.36, 1) 120ms 1 both;
+}
+
+.animate-sparkle-pop {
+  animation: sparkleBadgePop 700ms cubic-bezier(0.18, 0.89, 0.32, 1.25) 160ms both;
+}
+
+.animate-glint-twinkle {
+  animation: glintTwinkle 1.25s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.animate-stage-pulse {
+  animation: stagePulseRing 2.8s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+}
+
+.animate-stage-complete {
+  animation: stageCheckSettle 950ms cubic-bezier(0.18, 0.89, 0.32, 1.2) both;
+}
+
+.animate-stage-unlock-ring {
+  animation: stageUnlockRing 1.05s cubic-bezier(0.22, 1, 0.36, 1) 1 both;
+}
+
+.animate-botanical-bloom {
+  animation: botanicalBloom 880ms cubic-bezier(0.18, 0.89, 0.32, 1.18) 140ms both;
+}
+
+.animate-match-glow {
+  animation: matchGlow 750ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.animate-soft-nudge {
+  animation: softNudge 550ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.sheen-overlay {
+  position: relative;
+  overflow: hidden;
+}
+
+.sheen-overlay::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  width: 45%;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(251, 248, 242, 0.24),
+    transparent
+  );
+  animation: sheenSweep 2.2s cubic-bezier(0.22, 1, 0.36, 1) 250ms 1 both;
+  pointer-events: none;
+}
+
+@keyframes headerGradientFlow {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+@keyframes headerGoldGleam {
+  0% {
+    opacity: 0;
+    transform: translateX(-115%) skewX(-20deg);
+  }
+  20% {
+    opacity: 1;
+  }
+  65% {
+    opacity: 0.9;
+  }
+  100% {
+    opacity: 0;
+    transform: translateX(215%) skewX(-20deg);
+  }
+}
+
+.reward-header-bg {
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(
+    120deg,
+    #273826 0%,
+    #354a34 32%,
+    #475e3e 52%,
+    #8f6b28 70%,
+    #354a34 86%,
+    #273826 100%
+  );
+  background-size: 240% 100%;
+  animation: headerGradientFlow 4.5s ease-in-out infinite;
+}
+
+.reward-header-bg::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  width: 48%;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(251, 248, 242, 0.26),
+    rgba(244, 217, 140, 0.32),
+    transparent
+  );
+  animation: headerGoldGleam 3.2s cubic-bezier(0.22, 1, 0.36, 1) 180ms infinite;
+  pointer-events: none;
+}
+
+@keyframes collectionButtonPulse {
+  0% {
+    transform: scale(1);
+    box-shadow: 0 0 0 0 rgba(161, 74, 59, 0.42);
+  }
+  38% {
+    transform: scale(1.06);
+    box-shadow: 0 0 0 7px rgba(161, 74, 59, 0.16), 0 6px 16px -4px rgba(53, 74, 52, 0.22);
+  }
+  100% {
+    transform: scale(1);
+    box-shadow: 0 0 0 13px rgba(161, 74, 59, 0);
+  }
+}
+
+@keyframes newDotBeacon {
+  0% {
+    opacity: 0.85;
+    transform: scale(1);
+  }
+  100% {
+    opacity: 0;
+    transform: scale(2.2);
+  }
+}
+
+.animate-collection-attention {
+  animation: collectionButtonPulse 1.25s cubic-bezier(0.22, 1, 0.36, 1) 1 both;
+}
+
+.animate-new-beacon {
+  animation: newDotBeacon 1.3s cubic-bezier(0.22, 1, 0.36, 1) 1 both;
+}
+
+.archival-scrollbar {
+  scrollbar-width: thin;
+  scrollbar-color: #b9ad98 transparent;
+}
+
+.archival-scrollbar::-webkit-scrollbar {
+  width: 7px;
+}
+
+.archival-scrollbar::-webkit-scrollbar-track {
+  background: rgba(237, 229, 213, 0.55);
+  border-radius: 9999px;
+  margin-block: 8px;
+}
+
+.archival-scrollbar::-webkit-scrollbar-thumb {
+  background-color: #b9ad98;
+  border-radius: 9999px;
+  border: 1.5px solid #fbf8f2;
+}
+
+.archival-scrollbar::-webkit-scrollbar-thumb:hover {
+  background-color: #8d7e68;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
