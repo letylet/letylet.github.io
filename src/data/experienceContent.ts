@@ -346,7 +346,7 @@ export const UI_TEXT = {
     el: 'Το Μυστήριο Λύθηκε! Ολοκληρώσατε την Εμπειρία του Ιπποκράτη.',
   },
   congratulationsSummary: {
-    en: 'So there was never a thief at all—Hippocrates himself scattered his pages across Larissa! Seeing how still modern life has grown, he crafted this walk so you would step outside, explore, and walk over 3 km for your own prevention and vitality.',
+    en: 'So there was never a thief at all—Hippocrates himself scattered his pages across Larissa! Seeing how still modern life has grown, he crafted this walk so you would step outside, explore, and walk over 1.5 kmfor your own prevention and vitality.',
     el: 'Τελικά δεν υπήρξε ποτέ κλέφτης—ο ίδιος ο Ιπποκράτης έκρυψε τις σελίδες στη Λάρισα! Βλέποντας τη σύγχρονη καθιστική ζωή, έστησε αυτή τη διαδρομή ώστε να βγείτε έξω, να εξερευνήσετε και να περπατήσετε πάνω από 3 χλμ. για την πρόληψη και την υγεία σας.',
   },
   walkMilestoneBadge: {
@@ -1001,7 +1001,7 @@ export const STAGES: Stage[] = [
       {
         expression: 'happy',
         assistant: {
-          en: 'Look how far you’ve come—more than 3 km on your own two feet! Make your personal Health Commitment below to seal the restored diary.',
+          en: 'Look how far you’ve come—more than 1.5 kmon your own two feet! Make your personal Health Commitment below to seal the restored diary.',
           el: 'Κοιτάξτε πόσο περπατήσατε—πάνω από 3 χιλιόμετρα με τα πόδια σας! Δώστε την Προσωπική σας Δέσμευση Υγείας παρακάτω για να σφραγίσετε το ημερολόγιο.',
         },
       },
