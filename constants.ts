@@ -33,7 +33,7 @@ export const PROJECTS: Project[] = [
     id: 'food-devils',
     title: {
       it: 'Videogioco 3D: Food Devils',
-      en: '3D vidogame: Food Devils'
+      en: '3D videogame: Food Devils'
     },
     subtitle: {
       it: 'Unity Developer | Studio Daimon',
