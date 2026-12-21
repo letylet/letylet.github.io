@@ -13,7 +13,7 @@ const ROOMS_DATA: Record<RoomId, InteractiveObjectData[]> = {
   HUB: [],
   GAMES: [
     { id: 'g5', imageUrl: getRoomElementImage("GAMES", "list.png"), label: {it: 'Lista Videogiochi', en: 'Games List'}, x: 74, y: 7, contentType: 'LIST', contentKey: 'gamesPoster', size: "16" },
-    { id: 'g1', imageUrl: getRoomElementImage("GAMES", "screen.png"), label: {it: 'Applied game: Umbrella +', en: 'Main project'}, x: 40, y: 26, contentType: 'MISSION', contentKey: 'workstation', size: "29" },
+    { id: 'g1', imageUrl: getRoomElementImage("GAMES", "screen.png"), label: {it: 'Applied game: Umbrella+', en: 'Main project'}, x: 40, y: 26, contentType: 'MISSION', contentKey: 'workstation', size: "29" },
     { id: 'g2', imageUrl: getRoomElementImage("GAMES", "lamp.png"), label: {it: 'Visione', en: 'Vision'}, x: 17, y: 28, contentType: 'TEXT', contentKey: 'lamp', size: "16" },
     //{ id: 'g3', imageUrl: getRoomElementImage("GAMES", "snake.png"), label: {it: 'Snake', en: 'Snake'}, x: 67, y: 33, contentType: 'TEXT', contentKey: 'console', size: "15" },
     { id: 'g4', imageUrl: getRoomElementImage("GAMES", "unity.png"), label: {it: 'Unity', en: 'Unity'}, x: 28, y: 7, contentType: 'TEXT', contentKey: 'unityIcon', size: "9" },

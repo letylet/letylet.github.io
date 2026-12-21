@@ -5,7 +5,7 @@ Welcome to the repository of my personal portfolio! This project is a reflection
 <h2>🛠 The Tech Stack </h2>
 To keep the site fast, responsive, and easy to maintain, I chose a modern web stack:
 
-Framework: Next.js (React)
+Framework: React
 Styling: Tailwind CSS – for a lightweight, utility-first approach to design.
 
 

@@ -69,7 +69,7 @@ export const translations = {
             problem: "",
             solution: 'Un applied game sviluppato nel contesto del <b>progetto Erasmus+ KA2 “Edugaming vs. Radicalisation: strategies for beginners”</b>. Un <b>platform in 2D</b> sviluppato in Unity, fruibile sia su browser desktop che mobile. Affronta il tema dei discorsi d’odio contro la comunità LGBTQ+.',
             resp: "Junior Unity Developer",
-            results: "Da qui è nata la mia passione. Ho avuto modo di comprendere e partecipare alle fasi di <b>progettazione e sviluppo</b> di un applied game e imparare a sviluppare <b>meccaniche di gioco</b>, <b>animazioni</b>, <b>sistemi di dialogo</b>, <b>sistemi di particelle</b>, <b>localizzazione di testi per la gesione di diverse lingue</b> e molto altro"
+            results: "Da qui è nata la mia passione. Ho avuto modo di comprendere e partecipare alle fasi di <b>progettazione e sviluppo</b> di un applied game e imparare a sviluppare <b>meccaniche di gioco</b>, <b>animazioni</b>, <b>sistemi di dialogo</b>, <b>sistemi di particelle</b>, <b>localizzazione di testi per la gestione di diverse lingue</b> e molto altro"
           }
         },
         unityIcon: {
@@ -107,7 +107,7 @@ export const translations = {
           label: "Museo",
           mission: {
             problem: "",
-            solution: "<b>Una guida AR per il museo Bagatti Valsecchi</b>: inquadrando dei <b>marker</b> all'interno delle stanze, si possono visualizzare immagini di approfondimenti riguardo specifici oggetti e ascoltare l'audioguida.",
+            solution: "<b>Una guida AR per il museo Bagatti Valsecchi</b>: inquadrando dei <b>marker</b> all'interno delle stanze, si possono visualizzare immagini di approfondimenti riguardo a specifici oggetti e ascoltare l'audioguida.",
             resp: "Unity Developer",
             results: "Realizzare un'esperienza di realtà aumentata accessibile via web per un museo è stata per me una <b>sfida</b> esaltante."
           }
@@ -125,7 +125,7 @@ export const translations = {
           label: "Questo Sito",
           mission: {
             problem: "",
-            solution: "Un sito in cui cerco di raccontare me e ed il mio lavoro evidenziando <b>sia la mia parte logica e analitica sia quella creativa e innovativa</b>. Le tecnologie utilizzate sono React e Tailwind. Inizialmente ho utilizzato l'IA (<b>Google AI Studio</b>) per avere una base di partenza che ho poi ampliato, lavorando sul codice, aggiungendo nuove funzionalità e rifinendo la struttura",
+            solution: "Un sito in cui cerco di raccontare me e e il mio lavoro evidenziando <b>sia la mia parte logica e analitica sia quella creativa e innovativa</b>. Le tecnologie utilizzate sono React e Tailwind. Inizialmente ho utilizzato l'IA (<b>Google AI Studio</b>) per avere una base di partenza che ho poi ampliato, lavorando sul codice, aggiungendo nuove funzionalità e rifinendo la struttura",
             resp: "Progettazione, design e sviluppo dell'intero sito",
             results: "Questo progetto mi ha permesso di <b>sperimentarmi con l'intelligenza artificiale</b> e mettere alla prova le mie capacità di <b>progettazione di esperienze</b>."
           }
@@ -136,7 +136,7 @@ export const translations = {
         },
         shelf: {
           label: "Libreria Tech",
-          text: "Queste sono le <b>tecnologie</b> che ho usato per lo sviluppo web fin'ora. \n \nOgni strumento presenta potenzialità e carenze, <b>in ogni situazione cerco di scegliere il più adatto</b>."
+          text: "Queste sono le <b>tecnologie</b> che ho usato per lo sviluppo web finora. \n \nOgni strumento presenta potenzialità e carenze, <b>in ogni situazione cerco di scegliere il più adatto</b>."
         },
         blind: {
           label: "Accessibilità",
@@ -159,7 +159,7 @@ export const translations = {
         },
         camera: {
           label: "Fotocamera",
-          text: "<b>Fotografia</b> e <b>video editing</b> sono altre due mie passioni. All'università ho avuto modo di studiare strumenti di video editing, photo editing e anche modellazione 3D"
+          text: "<b>Fotografia</b> e <b>video editing</b> sono altre due mie passioni. All'università ho avuto modo di studiare strumenti di video editing, photo editing e anche modellazione 3D."
         },
         crossStitch: {
           label: "Punto Croce",
@@ -167,7 +167,7 @@ export const translations = {
         },
         solarSystem: {
           label: "Esperienza immersiva in C++",
-          text: "Il progetto universitario più <b>ambizioso</b> e divertente che ho realizzato è stato un'esperienza interattiva realizzata interamente con <b>C++ e OpenGL</b>, programmando il <b>Vertex shader</b> e il <b>fragment shader</b> tramite glsl. L'esperienza prevede la libera esplorazione di una stanza e il teletrasporto all'interno del sistema solare tramite portale animato."
+          text: "Il progetto universitario più <b>ambizioso</b> e divertente che ho realizzato è stato un'esperienza interattiva realizzata interamente con <b>C++ e OpenGL</b>, programmando il <b>Vertex shader</b> e il <b>fragment shader</b> tramite GLSL. L'esperienza prevede la libera esplorazione di una stanza e il teletrasporto all'interno del sistema solare tramite portale animato."
         },
         tech: {
           label: "Tecnologie",
@@ -189,7 +189,7 @@ export const translations = {
       cta: "Explore Projects",
       immersiveBtn: "Interactive Exploration",
       tooltips: {
-        github: "Check my code",
+        github: "Check out my code",
         linkedin: "Let's connect!",
         email: "Send me an email",
         projects: "Full Project List",
@@ -228,8 +228,8 @@ export const translations = {
       welcome: {
         step1: {
           title: "Welcome!",
-          text: "Explore my skills through an interactive experience. Click the buttons to enter the themed rooms (Video Games, Web, AR/VR), and once inside, interact with the objects to discover content, projects, and insights.",
-          button: "How it works?"
+          text: "Explore my skills through an interactive experience. Click the buttons to enter the themed rooms (Videogames, Web, AR/VR, Extra), and once inside, interact with the objects to discover content, projects, and insights.",
+          button: "How does it work?"
         },
         step2: {
           title: "Navigation Instructions",
@@ -260,16 +260,16 @@ export const translations = {
         },
         unityIcon2: {
           label: "Unity",
-          text: "Unity is the engine I know best.I used it to develop all the immersive experiences."
+          text: "Unity is the engine I know best. I used it to develop all the immersive experiences."
         },
         gamesPoster: {
           label: "Games",
           title: "I have worked on different kinds of videogames:",
-          list: "• Umbrella+ (Serious Game, 2D, Platform)\n• SeaRing (Indie Puzzle/Action, 2D)\n• Food Devils (Roguelike/Tattic, 3D)\n• Bubbleship Escape (Global Game Jam 2025, Labirinth, 2D) \n• Mascaria (Global Game Jam 2026, Card Game, 2D)\n• Snake Multiplayer (Arcade, 2D)"
+          list: "• Umbrella+ (Serious Game, 2D, Platform)\n• SeaRing (Indie Puzzle/Action, 2D)\n• Food Devils (Roguelike/Tactical, 3D)\n• Bubbleship Escape (Global Game Jam 2025, Labyrinth, 2D) \n• Mascaria (Global Game Jam 2026, Card Game, 2D)\n• Snake Multiplayer (Arcade, 2D)"
         },
         lamp: {
           label: "Lamp",
-          text: "What I like about video games is their ability to actively <b>engage</b> people, making them an excellent tool for conveying emotions, values, and concepts. My favorite games are <b>Applied Games</b>.",
+          text: "What I like about videogames is their ability to actively <b>engage</b> people, making them an excellent tool for conveying emotions, values, and concepts. My favorite games are <b>Applied Games</b>.",
         },
         // console: {
         //   label: "Retro Console",
@@ -307,7 +307,7 @@ export const translations = {
           label: "My Portfolio",
           mission: {
             problem: "",
-            solution: "A website where I try to talk about myself and my work, seeking to highlight <b>both my logical and responsible side as well as my creative and innovative one</b>. The technologies used are: Next, React, and Tailwind. I initially used AI (<b>Google AI Studio</b>) to have a starting point and then worked on the code, adding missing features and refining the structure.",
+            solution: "A website where I try to talk about myself and my work, seeking to highlight <b>both my logical and responsible side as well as my creative and innovative one</b>. The technologies used are: React and Tailwind. I initially used AI (<b>Google AI Studio</b>) to have a starting point and then worked on the code, adding missing features and refining the structure.",
             resp: "Design and development of the entire website",
             results: "With this website, I tried to represent myself and <b>I took care of every single aspect (experience design, UI/UX, development)</b>. This project allowed me to <b>experiment with artificial intelligence</b> and put my <b>experience design</b> skills to the test."
           }
@@ -339,10 +339,10 @@ export const translations = {
         },
         crossStitch: {
           label: "Cross Stitch",
-          text: "I love handcraft so I used my programming skills to create a Python software that converts images into cross-stitch patterns!"
+          text: "I love handicrafts, so I used my programming skills to create a Python program that converts images into cross-stitch patterns!"
         },
         solarSystem: {
-          label: "Immersive experience with c++",
+          label: "Immersive experience with C++",
           text:"The most <b>ambitious</b> and fun university project I created was an interactive experience built entirely with <b>C++ and OpenGL</b>, programming the <b>Vertex shader</b> and <b>fragment shader</b> using GLSL. The experience features free exploration of a room and teleportation into the solar system via an animated portal."
         },
         tech: {
@@ -354,7 +354,7 @@ export const translations = {
         problem: "Problem",
         solution: "The project",
         responsibilities: "My role",
-        results: "Why is it important for me"
+        results: "Why is it important to me"
       }
     }
   }

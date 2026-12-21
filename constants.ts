@@ -17,7 +17,7 @@ export const PROJECTS: Project[] = [
       en: 'Analysis and development of an interactive AR guide accessible via web. Users can scan room elements to view augmented content.'
     },
     fullDescription: {
-      it: 'L’esperienza prevede che inquadrando dei marker (delle foto dei vari elementi di interesse presenti nel museo), compaia un interfaccia che permette la visione di fotografie antiche e la possibilità di ascoltare o leggere la guida relativa al punto di interesse inquadrato. \n\nRESPONSABILITÀ: \nMi sono occupata dello sviluppo dell’interfaccia grafica, della gestione di MindAR per la realtà aumentata e delle interazioni dell’utente.',
+      it: 'L’esperienza prevede che inquadrando dei marker (delle foto dei vari elementi di interesse presenti nel museo), compaia un’interfaccia che permette la visione di fotografie antiche e la possibilità di ascoltare o leggere la guida relativa al punto di interesse inquadrato. \n\nRESPONSABILITÀ: \nMi sono occupata dello sviluppo dell’interfaccia grafica, della gestione di MindAR per la realtà aumentata e delle interazioni dell’utente.',
       en: 'I collaborated on the creation of an augmented reality audio guide accessible via web for the Bagatti Valsecchi Museum in Milan. The experience involves scanning markers (photos of various elements of interest in the museum) to reveal an interface allowing the viewing of ancient photographs and the ability to listen to or read the guide related to the point of interest. \n\nRESPONSIBILITIES: \nI was responsible for the development of the graphical interface, the user interaction and the management of MindAR for augmented reality.'
     },
     tags: ['Unity', 'C#', 'Web', '2D', 'WebGL', 'MindAR'],
@@ -40,11 +40,11 @@ export const PROJECTS: Project[] = [
       en: 'Unity Developer | Studio Daimon'
     },
     shortDescription: {
-      it: 'Collaborazione nello svilupo di un videogioco 3D con Unity',
+      it: 'Collaborazione nello sviluppo di un videogioco 3D con Unity',
       en: 'Collaborated on the development of a 3D game built with Unity.'
     },
     fullDescription: {
-      it: 'IL GIOCO: \nCostruisci e gestisci un ristorante tutto tuo per attirare nuovi avventurieri e potenziare Diavoli e umani con del cibo mostruoso. unisce la strategia dei classici RPG-tattici a elementi del genere roguelike. \n\nRESPONSABILITÀ: \nSviluppo schermate di UI, meccaniche di gioco e bug fixing. \n\nCOSA HO IMPARATO: \n- Importazione e gestione Spine models in Unity \n- Gestione avanzata della UI \n- Gestione animazioni e sequenze di animazioni con DOTween \n- Capacità di inserirmi in un progetto complesso in uno stato di sviluppo già avanzato \n',
+      it: 'IL GIOCO: \nCostruisci e gestisci un ristorante tutto tuo per attirare nuovi avventurieri e potenziare Diavoli e umani con del cibo mostruoso. Unisce la strategia dei classici RPG-tattici a elementi del genere roguelike. \n\nRESPONSABILITÀ: \nSviluppo schermate di UI, meccaniche di gioco e bug fixing. \n\nCOSA HO IMPARATO: \n- Importazione e gestione Spine models in Unity \n- Gestione avanzata della UI \n- Gestione animazioni e sequenze di animazioni con DOTween \n- Capacità di inserirmi in un progetto complesso in uno stato di sviluppo già avanzato \n',
       en: 'THE GAME: \nHunt monsters, loot their spoils and cook some otherworldly dishes! You can customize your own restaurant to attract new human adventurers and power up your Food Devils through hellish contracts! \n\n RESPONSIBILITIES: \nUI, gameplay mechanics and bug fixing. '
     },
     tags: ['Unity', 'C#', 'Desktop', '3D', 'DOTween'],
@@ -63,15 +63,15 @@ export const PROJECTS: Project[] = [
       en: 'AR app to interact with murales'
     },
     subtitle: {
-      it: 'Unity developer | tesi utiversitaria',
+      it: 'Unity developer | tesi universitaria',
       en: 'Unity developer | University thesis'
     },
     shortDescription: {
       it: 'Applicazione che permette di interagire con dei murales inquadrandoli con il proprio dispositivo. ',
-      en: 'Augmented reality application for the enhancement of Murals.'
+      en: 'Augmented reality application for the enhancement of murals.'
     },
     fullDescription: {
-      it: "Ho progettato e realizzato l'applicazione con Unity e Vuforia. L'esperienza prevede l'interazione con i Murales che si trovano nel paese di Sant'Angelo di Roccalvecce. Inquadrando le opere compaiono degli oggetti con i quali interagire e giocare. \n\nOBIETTIVO: \nPermettere ai visitatori di scoprire in modo interattivo più informazioni riguardo l'opera e la storia raccontata. \n\n COSA HO IMPARATO: \n- Gestione realtà aumentata con Unity e Vuforia \n- Particle System in Unity \n- Spawn dinamico di prefab con riutilizzo di gameobject",
+      it: "Ho progettato e realizzato l'applicazione con Unity e Vuforia. L'esperienza prevede l'interazione con i Murales che si trovano nel paese di Sant'Angelo di Roccalvecce. Inquadrando le opere compaiono degli oggetti con i quali interagire e giocare. \n\nOBIETTIVO: \nPermettere ai visitatori di scoprire in modo interattivo più informazioni riguardo all'opera e la storia raccontata. \n\n COSA HO IMPARATO: \n- Gestione realtà aumentata con Unity e Vuforia \n- Particle System in Unity \n- Spawn dinamico di prefab con riutilizzo di gameobject",
       en: 'I designed and developed an AR application using Unity and Vuforia. The experience features interactive engagement with the murals located in the village of Sant’Angelo di Roccalvecce. \n\nGOAL: \nTo enable visitors to discover in-depth information about the paintings and the stories they describe, through an immersive and interactive interface.'
     },
     tags: ['Unity', 'C#','2D', 'Mobile', 'Vuforia', 'AR', 'Game Design'],
@@ -87,8 +87,8 @@ export const PROJECTS: Project[] = [
   {
     id: 'umbrella-plus',
     title: {
-      it: 'Videogioco 2D: Umbrella +',
-      en: '2D videogame: Umbrella +'
+      it: 'Videogioco 2D: Umbrella+',
+      en: '2D videogame: Umbrella+'
     },
     subtitle: {
       it: 'Unity Developer | Plumesoft Games',
@@ -105,7 +105,7 @@ export const PROJECTS: Project[] = [
     tags: ['Unity','C#', '2D', 'Mobile', 'Desktop', 'Ink', 'Bone Editor'],
     images: ['umbrellaPlus.png'],
     date: {
-      it: 'Sett 2022 - Dic 2022',
+      it: 'Set 2022 - Dic 2022',
       en: 'Sep 2022 - Dec 2022'
     },
     sortDate: '2022-09-01',
@@ -170,7 +170,7 @@ export const PROJECTS: Project[] = [
       en: 'Interactive experience with C++ and OpenGL'
     },
     shortDescription: {
-      it: "Applicazione realizzata in C++ e OpenGL. Lavoro di gruppo in cui abbiamo realizzato una stanza (usando una cube map) nella quale muoversi fino al raggiungimento di un portale che trasporta l'utente in un modello 3D del sistema solare. Abbiamo creato la libreria matematica da zero e abbiamo creato e gestito la scena scrivendo il codice per i Vertex e Fragment shader custom usando glsl.",
+      it: "Applicazione realizzata in C++ e OpenGL. Lavoro di gruppo in cui abbiamo realizzato una stanza (usando una cube map) nella quale muoversi fino al raggiungimento di un portale che trasporta l'utente in un modello 3D del sistema solare. Abbiamo creato la libreria matematica da zero e abbiamo creato e gestito la scena scrivendo il codice per i Vertex e Fragment shader custom usando GLSL.",
       en: 'Application developed in C++ and OpenGL. A collaborative project featuring a room (rendered using a cubemap) where the player can move until reaching a portal that transports them to a 3D model of the solar system. We built the math library from scratch and managed the scene by writing custom Vertex and Fragment shaders using GLSL.'
     },
     tags: ['C++', 'Desktop', 'OpenGL', 'GLSL'],
@@ -201,7 +201,7 @@ export const PROJECTS: Project[] = [
     },
     shortDescription: {
       it: 'Videogioco Snake con modalità a 2 giocatori e classifica realizzato in Java.',
-      en: 'Snake video game with 2-player mode and leaderboard.'
+      en: 'Snake videogame with 2-player mode and leaderboard.'
     },
     tags: ['Java', '2D', 'Desktop'],
     images: ['snake2players.png'],
@@ -216,7 +216,7 @@ export const PROJECTS: Project[] = [
       en: 'Image to cross-stitch pattern converter'
     },
     shortDescription: {
-      it: 'Ideazione e sviluppo in Python di un app che converte delle immagini in schemi per il punto croce e fornisce contestualmente la lista di filati necessaria alla realizzazione.',
+      it: "Ideazione e sviluppo in Python di un'app che converte delle immagini in schemi per il punto croce e fornisce contestualmente la lista di filati necessaria alla realizzazione.",
       en: 'Python program that converts images into cross-stitch patterns.'
     },
     tags: ['Python'],
@@ -229,7 +229,7 @@ export const PROJECTS: Project[] = [
     id: 'robot',
     title: {
       it: 'Robot con sensori ad ultrasuoni',
-      en: 'Robot that avoid obstacles'
+      en: 'Robot that avoids obstacles'
     },
     shortDescription: {
       it: 'Ideazione e realizzazione con Arduino di un robot capace di muoversi in un ambiente, riconoscere ostacoli tramite sensori ad ultrasuoni e, nel caso, evitarli.',

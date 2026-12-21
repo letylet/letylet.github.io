@@ -144,7 +144,7 @@ const InfoModal: React.FC<InfoModalProps> = ({ objectData, onClose }) => {
 
             {/* Footer */}
             <div className="p-4 bg-slate-50 border-t border-slate-200 flex justify-center">
-                <Button onClick={() => { navigate("/projects")}} variant="secondary">vai alla lista progetti</Button>
+                <Button onClick={() => { navigate("/projects")}} variant="secondary">Vai alla lista progetti</Button>
             </div>
         </div>
         </div>
