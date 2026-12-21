@@ -229,7 +229,7 @@ export const PROJECTS: Project[] = [
     id: 'robot',
     title: {
       it: 'Robot con sensori ad ultrasuoni',
-      en: 'Obstacle that avoid obstacles'
+      en: 'Robot that avoid obstacles'
     },
     shortDescription: {
       it: 'Ideazione e realizzazione con Arduino di un robot capace di muoversi in un ambiente, riconoscere ostacoli tramite sensori ad ultrasuoni e, nel caso, evitarli.',
