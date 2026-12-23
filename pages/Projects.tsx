@@ -16,7 +16,7 @@ const Projects: React.FC = () => {
   const [sortOrder, setSortOrder] = useState<'newest' | 'oldest' | 'category' | 'default'>('default');
   const [isInteracting, setIsInteracting] = useState(false);
 
-  useEffect(() => window.scrollTo(0, 0), []);
+  useEffect(() => {window.scrollTo(0, 0)}, []);
 
   // Extract all unique tags from projects
   const allTags = useMemo(() => {
