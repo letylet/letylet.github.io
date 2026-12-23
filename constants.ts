@@ -57,6 +57,35 @@ export const PROJECTS: Project[] = [
     category: ProjectCategory.GAME
   },
   {
+    id: "iDemo-hackaton", 
+    title: {
+      it: "Hippocrates Experience: esperienza game-based la città di Larissa, Grecia",
+      en: "Hippocrates Experience: game-based experience for Larissa, Greece"
+    },
+    subtitle: {
+      it: "Experience design | iDemo hackaton", 
+      en: "Experience design | iDemo hackaton"
+    },
+    shortDescription: {
+      it: "Progettazione e prototipazione di un'esperienza gamificata per valorizzare il patrimonio storico e culturale di Larissa, riscoprendo la figura di Ippocrate e il suo legame con la città.",
+      en: "Design and prototyping of a gamified experience to showcase Larissa's historical and cultural heritage, rediscovering Hippocrates and his connection to the city."
+    }, 
+    fullDescription: {
+      it: "Il progetto è stato realizzato nell'ambito dell'i-DEMO Hackathon, in due giorni di lavoro, da un team di tre persone con il supporto di un mentore locale, esperto del territorio di Larissa, che ci ha aiutato a individuare le principali criticità e opportunità.\nAttraverso una narrazione interattiva, i partecipanti sono invitati a ritrovare le pagine perdute del diario di Ippocrate, sparse in diversi luoghi della città. Un percorso a tappe, supportato da QR code, contenuti audio e quiz e puzzle da risolvere, li guida alla scoperta di luoghi significativi di Larissa, facendo conoscere la figura di Ippocrate, le sue scoperte e il suo legame con la città.\n\n RESPONSABILITÀ:\n Mi sono occupata della progettazione dell'esperienza, dall'analisi del contesto e definizione del concept alla progettazione delle meccaniche di gamification e dello storytelling, fino alla realizzazione di un prototipo rapido.",
+      en: "The project was developed as part of the i-DEMO Hackathon over two days, by a team of three people with the support of a local mentor, who provided valuable insights into Larissa's territory and helped us identify its main challenges and opportunities.\nThrough an interactive narrative, participants are invited to find the lost pages of Hippocrates' diary, scattered across different locations in the city. A multi-stop journey featuring QR codes, audio content, quizzes and puzzles guides them through significant places in Larissa, introducing them to Hippocrates, his discoveries and his connection to the city.\n\nRESPONSIBILITIES:\nI was responsible for the experience design, from context analysis and concept development to the design of gamification mechanics and storytelling, as well as the creation of a rapid prototype."
+    },
+    tags: ['Game Design'],
+    gameLink:"https://ai.studio/apps/952ddd40-e794-4f3a-ac76-c2f640916bce",
+    images: ['hippocrates.jpeg', 'hippocrates2.png', 'hippocrates3.png'],
+    date: {
+          it: 'Nov 2026',
+          en: 'Nov 2022'
+        },
+    sortDate: '2026-11-20',
+    type: ProjectType.EXPANDABLE,
+    category: ProjectCategory.IMMERSIVE
+  },
+  {
     id: 'tesi-ar',
     title: {
       it: 'Applicazione in AR per la valorizzazione di murales',
@@ -149,15 +178,15 @@ export const PROJECTS: Project[] = [
       en: 'Unity developer'
     },
     shortDescription: {
-      it: 'Sviluppo meccaniche di gioco per gioco indie d\'azione/puzzle in 2D.',
-      en: 'Development of game mechanics for an indie 2D action/puzzle game.'
+      it: 'Collaborazione allo sviluppo delle meccaniche di gioco di un videogioco indie 2D action/puzzle.',
+      en: 'Contributed to the development of game mechanics for an indie 2D action/puzzle game.'
     },
     tags: ['Unity', 'C#', '2D', 'Desktop'],
     images: ['searing.jpg'],
-    date: {
-      it: '2024',
-      en: '2024'
-    },
+    // date: {
+    //   it: '2024',
+    //   en: '2024'
+    // },
     sortDate: '2024-02-01',
     type: ProjectType.FIXED,
     category: ProjectCategory.GAME,
