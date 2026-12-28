@@ -78,8 +78,8 @@ export const PROJECTS: Project[] = [
     gameLink:"https://ai.studio/apps/952ddd40-e794-4f3a-ac76-c2f640916bce",
     images: ['hippocrates.jpeg', 'hippocrates2.png', 'hippocrates3.png'],
     date: {
-          it: 'Nov 2026',
-          en: 'Nov 2022'
+          it: 'Novembre 2026',
+          en: 'November 2022'
         },
     sortDate: '2026-11-20',
     type: ProjectType.EXPANDABLE,
@@ -134,13 +134,36 @@ export const PROJECTS: Project[] = [
     tags: ['Unity','C#', '2D', 'Mobile', 'Desktop', 'Ink', 'Bone Editor'],
     images: ['umbrellaPlus.png'],
     date: {
-      it: 'Set 2022 - Dic 2022',
-      en: 'Sep 2022 - Dec 2022'
+      it: 'Settembre 2022 - Dicembre 2022',
+      en: 'September 2022 - December 2022'
     },
     sortDate: '2022-09-01',
     type: ProjectType.EXPANDABLE,
     gameLink: 'https://www.plumesoft.games/games/umbrellaplus/',
     category: ProjectCategory.GAME
+  },
+  {
+    id: 'exp-vr',
+    title: {
+      it: 'Esperienze in realtà virtuale',
+      en: 'Virtual reality projects'
+    },
+    subtitle: {
+      it: 'UNITY DEVELOPER',
+      en: 'UNITY DEVELOPER'
+    },
+    shortDescription: {
+      it: "Ho realizzato due esperienze immersive in realtà virtuale per visori Meta Quest: un simulatore di guida di una Vespa e un viaggio interattivo alla scoperta di Gragnano, delle sue tradizioni e della storia della produzione della pasta.",
+      en: 'I developed two immersive virtual reality experiences for Meta Quest headsets: a Vespa driving simulator and an interactive journey exploring Gragnano, its traditions, and the history of pasta-making.'
+    },
+    tags: ['Unity', 'C#', 'VR'],
+    date: {
+      it: 'Febbraio 2026',
+      en: 'February 2026'
+    },
+    sortDate: '2026-02-01',
+    type: ProjectType.FIXED,
+    category: ProjectCategory.IMMERSIVE
   },
   {
     id: 'ggj-2026',
@@ -153,8 +176,8 @@ export const PROJECTS: Project[] = [
       en: '2D videogame: Mascaria'
     },
     shortDescription: {
-      it: "Gioco di carte in 2D ispirato al grande classico: 'Scopa'. Un roguelike single-player in cui si possono usare delle maschere per cambiare il seme o il valore delle carte in mano in modo da fare le prese migliori e sconfiggere l'avversario.",
-      en: 'A 2D card game inspired by the Italian classic "Scopa." A single-player roguelike where players can use masks to change the suit or value of the cards in their hand, allowing them to make the best captures and defeat the opponent.'
+      it: "Gioco di carte in 2D ispirato al grande classico: 'Scopa'. Un roguelike single-player in cui si possono usare delle maschere per cambiare il seme o il valore delle carte in mano in modo da fare le prese migliori e sconfiggere l'avversario. \n\n Dopo la Game Jam, il progetto è stato ulteriormente sviluppato e ampliato, entrando a far parte di Zagarolo Game City 2026, il programma di pre-accelerazione e supporto allo sviluppo di videogiochi promosso da Regione Lazio e Lazio Innova.",
+      en: 'A 2D card game inspired by the Italian classic "Scopa." A single-player roguelike where players can use masks to change the suit or value of the cards in their hand, allowing them to make the best captures and defeat the opponent.\n\nFollowing the Game Jam, the project was further developed and expanded, gaining admission to Zagarolo Game City 2026, a pre-acceleration programme supporting video game development promoted by the Lazio Region and Lazio Innova.'
     },
     tags: ['Unity', 'C#', '2D', 'Desktop', 'DOTween', 'Game Design'],
     images: ['mascaria.png'],

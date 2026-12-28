@@ -2,8 +2,8 @@
 export const translations = {
   it: {
     home: {
-      role: "Game Developer (Videogiochi/AR/VR) - Frontend Developer",
-      description: "Sviluppatrice con esperienza in Unity (Videogiochi, esperienze AR e VR) e frontend web. Sono appassionata di videogiochi e tecnologie immersive, credo nel loro potenziale nel risolvere problemi, trasmettere valori e insegnare. Il mio obiettivo è realizzare esperienze interattive che sorprendano, coinvolgano e ispirino.",
+      role: "Game Developer (Videogiochi/AR/VR) -  Experience Designer",
+      description: "Experience Designer & Creative Developer, con una laurea in Scienze e Tecnologie per i Media e un Master in Tecnologie Digitali e Immersive per l'Arte e la Cultura.\n\nAppassionata di videogiochi e tecnologie immersive, credo nel loro potenziale per risolvere problemi, trasmettere valori e stimolare l'apprendimento. Mi occupo sia di progettazione che di sviluppo, trasformando idee in esperienze digitali interattive, dai concept iniziali ai prototipi e ai prodotti finiti.\n\nIl mio obiettivo è creare esperienze capaci di sorprendere, coinvolgere e ispirare.",
       cta: "Lista Progetti",
       immersiveBtn: "Esplorazione Interattiva",
       tooltips: {
@@ -184,8 +184,8 @@ export const translations = {
   },
   en: {
     home: {
-      role: "Game Developer (Videogames/AR/VR) - Frontend Developer",
-      description: "Developer with experience in Unity and frontend web. I am passionate about videogames and immersive technologies, believing in their potential to solve problems, convey values, and teach. My goal is to create interactive experiences that surprise, engage, and inspire.",
+      role: "Game Developer (Videogames/AR/VR) - Experience Designer",
+      description: "Experience Designer & Creative Developer with a degree in Media Sciences and Technologies and specialized training in Digital and Immersive Technologies for Art and Culture.\n\nPassionate about videogames and immersive technologies, I believe in their potential to solve problems, convey values, and inspire learning. I work across both design and development, turning ideas into interactive experiences, from initial concepts to prototypes and finished products.\n\nMy goal is to create experiences that surprise, engage, and inspire.",
       cta: "Explore Projects",
       immersiveBtn: "Interactive Exploration",
       tooltips: {
